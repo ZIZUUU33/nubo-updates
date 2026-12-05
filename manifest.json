@@ -1,62 +1,26 @@
 {
  "v": 1,
- "at": "2026-12-05T15:43:40.457Z",
+ "at": "2026-12-05T16:20:01.482Z",
  "apps": {
-  "hub": {
-   "version": "1.0.6",
-   "size": 30852513,
-   "sha256": "b0937196a398ff188eb762f7a852fd5e9d4fcab506df8634123007e0ea308cf0",
-   "parts": [
-    {
-     "file": "files/hub-1.0.6.exe",
-     "size": 30852513,
-     "sha256": "b0937196a398ff188eb762f7a852fd5e9d4fcab506df8634123007e0ea308cf0"
-    }
-   ]
-  },
-  "visioo": {
-   "version": "1.3.17",
-   "size": 88236233,
-   "sha256": "7d2514c512b53ec45ba6e29dd9d30f12e3768b7d53a70a6f8c4a229845b10ef7",
-   "parts": [
-    {
-     "file": "files/visioo-1.3.17.exe",
-     "size": 88236233,
-     "sha256": "7d2514c512b53ec45ba6e29dd9d30f12e3768b7d53a70a6f8c4a229845b10ef7"
-    }
-   ]
-  },
-  "organizer": {
-   "version": "1.3.4",
-   "size": 57204363,
-   "sha256": "14db6d032945c29549f8e301d2c5423ca824fa66221e9ce64833d609d1eb1e45",
-   "parts": [
-    {
-     "file": "files/organizer-1.3.4.exe",
-     "size": 57204363,
-     "sha256": "14db6d032945c29549f8e301d2c5423ca824fa66221e9ce64833d609d1eb1e45"
-    }
-   ]
-  },
   "n4k": {
-   "version": "1.8.6",
-   "size": 243873846,
-   "sha256": "8e4954e2a7459768f52c8582b9ee0fe15524bdd950834929c515f2125ec0b857",
+   "version": "1.8.7",
+   "size": 243892411,
+   "sha256": "bf73ab5bbe298437f2c8a3fb665dc67f2faf7efb68d4713a3cddb9f880a8a5c8",
    "parts": [
     {
-     "file": "files/n4k-1.8.6.exe.p1",
+     "file": "files/n4k-1.8.7.exe.p1",
      "size": 94371840,
-     "sha256": "bb9573e7a8b85efbb86aa5a9eacc6e4d6211898f290612bed64ae01332595efa"
+     "sha256": "b8ddd65235785fb196eed837096eddfb7b6400ec9889dfba3cd979359469c505"
     },
     {
-     "file": "files/n4k-1.8.6.exe.p2",
+     "file": "files/n4k-1.8.7.exe.p2",
      "size": 94371840,
-     "sha256": "c5b1357c2a3f5b87e800fe2a25851a68cce282c33dfd6de9402f5c6be3570077"
+     "sha256": "4e1a2e18055ce8debfd97ca91d4b05285308de57750339c5fa71d1d971b7bbed"
     },
     {
-     "file": "files/n4k-1.8.6.exe.p3",
-     "size": 55130166,
-     "sha256": "98e5b1e32923a5545f75f111e191bc9b6692d04a4090001c5d150f0ca2b68efb"
+     "file": "files/n4k-1.8.7.exe.p3",
+     "size": 55148731,
+     "sha256": "ab231c40b6e068443ad1ab8084df041105ece0b2887731f033b03414b894ab9e"
     }
    ]
   }
