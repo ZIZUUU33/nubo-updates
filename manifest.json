@@ -1,0 +1,68 @@
+{
+ "v": 1,
+ "at": "2026-12-05T14:25:24.699Z",
+ "apps": {
+  "hub": {
+   "version": "1.0.6",
+   "size": 30852513,
+   "sha256": "b0937196a398ff188eb762f7a852fd5e9d4fcab506df8634123007e0ea308cf0",
+   "parts": [
+    {
+     "file": "files/hub-1.0.6.exe",
+     "size": 30852513,
+     "sha256": "b0937196a398ff188eb762f7a852fd5e9d4fcab506df8634123007e0ea308cf0"
+    }
+   ],
+   "notes": [
+    "Mises à jour depuis GitHub, en un clic",
+    "Visioo et Nubo Organizer dans la gamme"
+   ]
+  },
+  "visioo": {
+   "version": "1.3.16",
+   "size": 88232987,
+   "sha256": "87ad4f468e976db1143dfa490c692a0ba17662f5ec33004c449f99aa863a37a9",
+   "parts": [
+    {
+     "file": "files/visioo-1.3.16.exe",
+     "size": 88232987,
+     "sha256": "87ad4f468e976db1143dfa490c692a0ba17662f5ec33004c449f99aa863a37a9"
+    }
+   ]
+  },
+  "organizer": {
+   "version": "1.3.4",
+   "size": 57204363,
+   "sha256": "14db6d032945c29549f8e301d2c5423ca824fa66221e9ce64833d609d1eb1e45",
+   "parts": [
+    {
+     "file": "files/organizer-1.3.4.exe",
+     "size": 57204363,
+     "sha256": "14db6d032945c29549f8e301d2c5423ca824fa66221e9ce64833d609d1eb1e45"
+    }
+   ]
+  },
+  "n4k": {
+   "version": "1.8.6",
+   "size": 243873846,
+   "sha256": "8e4954e2a7459768f52c8582b9ee0fe15524bdd950834929c515f2125ec0b857",
+   "parts": [
+    {
+     "file": "files/n4k-1.8.6.exe.p1",
+     "size": 94371840,
+     "sha256": "bb9573e7a8b85efbb86aa5a9eacc6e4d6211898f290612bed64ae01332595efa"
+    },
+    {
+     "file": "files/n4k-1.8.6.exe.p2",
+     "size": 94371840,
+     "sha256": "c5b1357c2a3f5b87e800fe2a25851a68cce282c33dfd6de9402f5c6be3570077"
+    },
+    {
+     "file": "files/n4k-1.8.6.exe.p3",
+     "size": 55130166,
+     "sha256": "98e5b1e32923a5545f75f111e191bc9b6692d04a4090001c5d150f0ca2b68efb"
+    }
+   ]
+  }
+ }
+}
