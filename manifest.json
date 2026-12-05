@@ -1,16 +1,16 @@
 {
  "v": 1,
- "at": "2026-12-05T16:20:46.387Z",
+ "at": "2026-12-05T16:57:07.403Z",
  "apps": {
   "hub": {
-   "version": "1.0.6",
-   "size": 30852513,
-   "sha256": "b0937196a398ff188eb762f7a852fd5e9d4fcab506df8634123007e0ea308cf0",
+   "version": "1.0.8",
+   "size": 31173417,
+   "sha256": "442905621cce213cc01f2ef06e905388e1ae2915468eb23f00c0659e31aada8a",
    "parts": [
     {
-     "file": "files/hub-1.0.6.exe",
-     "size": 30852513,
-     "sha256": "b0937196a398ff188eb762f7a852fd5e9d4fcab506df8634123007e0ea308cf0"
+     "file": "files/hub-1.0.8.exe",
+     "size": 31173417,
+     "sha256": "442905621cce213cc01f2ef06e905388e1ae2915468eb23f00c0659e31aada8a"
     }
    ]
   },
