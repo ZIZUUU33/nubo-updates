@@ -1,6 +1,6 @@
 {
  "v": 1,
- "at": "2026-12-05T14:25:24.699Z",
+ "at": "2026-12-05T15:43:40.457Z",
  "apps": {
   "hub": {
    "version": "1.0.6",
@@ -12,21 +12,17 @@
      "size": 30852513,
      "sha256": "b0937196a398ff188eb762f7a852fd5e9d4fcab506df8634123007e0ea308cf0"
     }
-   ],
-   "notes": [
-    "Mises à jour depuis GitHub, en un clic",
-    "Visioo et Nubo Organizer dans la gamme"
    ]
   },
   "visioo": {
-   "version": "1.3.16",
-   "size": 88232987,
-   "sha256": "87ad4f468e976db1143dfa490c692a0ba17662f5ec33004c449f99aa863a37a9",
+   "version": "1.3.17",
+   "size": 88236233,
+   "sha256": "7d2514c512b53ec45ba6e29dd9d30f12e3768b7d53a70a6f8c4a229845b10ef7",
    "parts": [
     {
-     "file": "files/visioo-1.3.16.exe",
-     "size": 88232987,
-     "sha256": "87ad4f468e976db1143dfa490c692a0ba17662f5ec33004c449f99aa863a37a9"
+     "file": "files/visioo-1.3.17.exe",
+     "size": 88236233,
+     "sha256": "7d2514c512b53ec45ba6e29dd9d30f12e3768b7d53a70a6f8c4a229845b10ef7"
     }
    ]
   },
